@@ -29,18 +29,15 @@ _____
 * **origin_pos._1** --- y coordinate of particles           
 * **origin_pos._0** --- z coordinate of particles   
 
+***
+
 ## raw_data
-* **event**                --- 
 * **id_event**             --- event identifier
-* **id_primary**           --- 
+* **id_primary**           --- PDG code of the initial particle 
 * **pos_primary**          --- 
-* **pos_primary._2**       ---
-* **pos_primary._1**       ---
-* **pos_primary._0**       ---
+* **pos_primary._[0-2]**   ---
 * **dir_primary**          ---
-* **dir_primary._2**       ---
-* **dir_primary._1**       ---
-* **dir_primary._0**       ---
+* **dir_primary._[0-2]**   ---
 * **hits**                 ---
 * **hits.id_pmt**          ---
 * **hits.id_chip**         ---
@@ -51,16 +48,10 @@ _____
 * **hits.id_fit**          ---
 * **hits.wavelength**      --- wavelength of detected photon
 * **hits.time**            ---
-* **hits.pos_exact._0**    --- 
-* **hits.pos_exact._1**    ---
-* **hits.pos_exact._2**    ---
-* **hits.pos_chip._[0-2]** --- real coordinates of photons on the detector
-* **hits.pos_vertex._0**   ---
-* **hits.pos_vertex._1**   ---
-* **hits.pos_vertex._2**   ---
-* **hits.dir_vertex._0**   ---
-* **hits.dir_vertex._1**   ---
-* **hits.dir_vertex._2**   ---
+* **hits.pos_exact._[0-2]**    --- 
+* **hits.pos_chip._[0-2]** --- real coordinates of photons on the detector (mm)
+* **hits.pos_vertex._[0-2]**   ---
+* **hits.dir_vertex._[0-2]**   ---
 * **hits.theta.first**     ---
 * **hits.theta.second**    ---
 * **hits.phi.first**       ---
