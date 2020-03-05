@@ -1,7 +1,8 @@
 **Welcome to the farich-pics wiki!**
 _____
 # ROOT-file format
-* **id_event**      --- event identifier
+
+## info-sim
 * **info_gen**      --- Farich Generator info         
 * **events**        --- number of events              
 * **momentum**      --- momentum of particles (MeV/c) 
@@ -26,7 +27,10 @@ _____
 * **trg_window**    ---                 
 * **origin_pos._2** --- x coordinate of particles           
 * **origin_pos._1** --- y coordinate of particles           
-* **origin_pos._0** --- z coordinate of particles           
+* **origin_pos._0** --- z coordinate of particles   
+
+## raw_data
+* **id_event**      --- event identifier        
 		                 
 		                 
 		                 
