@@ -25,31 +25,31 @@ _____
 * **chip_offset**   --- chip offset                
 * **focal_length**  --- distance between Cherenkov radiator and PD&Electrocics
 * **trg_window**    ---                 
-* **origin_pos._2** --- x coordinate of particles           
+* **origin_pos._2** --- z coordinate of particles           
 * **origin_pos._1** --- y coordinate of particles           
-* **origin_pos._0** --- z coordinate of particles   
+* **origin_pos._0** --- x coordinate of particles   
 
 ***
 
 ## raw_data
 * **id_event**             --- event identifier
-* **id_primary**           --- PDG code of the initial particle 
+* **id_primary**           --- PDG code of the initial particles 
 * **pos_primary**          --- 
-* **pos_primary._[0-2]**   ---
-* **dir_primary**          ---
-* **dir_primary._[0-2]**   ---
-* **hits**                 ---
+* **pos_primary._[0-2]**   --- coordinates of initial particles
+* **dir_primary**          --- 
+* **dir_primary._[0-2]**   --- velocity directions (Vi/V) of initial particles 
+* **hits**                 --- Farich Hit vector
 * **hits.id_pmt**          ---
 * **hits.id_chip**         ---
-* **hits.id_layer**        ---
+* **hits.id_layer**        --- numbers of layers where photons were produced
 * **hits.id_track**        ---
 * **hits.id_track_parent** ---
 * **hits.id_hit**          --- 
 * **hits.id_fit**          ---
-* **hits.wavelength**      --- wavelength of detected photon
-* **hits.time**            ---
-* **hits.pos_exact._[0-2]**    --- 
-* **hits.pos_chip._[0-2]** --- real coordinates of photons on the detector (mm)
+* **hits.wavelength**      --- wavelength of detected photon (nm)
+* **hits.time**            --- time of detected photons (?s)
+* **hits.pos_exact._[0-2]**    --- exact position of photons
+* **hits.pos_chip._[0-2]** --- pixel positions of photons on the detector
 * **hits.pos_vertex._[0-2]**   ---
 * **hits.dir_vertex._[0-2]**   ---
 * **hits.theta.first**     ---
