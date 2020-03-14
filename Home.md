@@ -15,9 +15,9 @@ _____
 * **layers.second** --- layers thickness (mm)       
 * **info_pmt**      --- Farich PMT info             
 * **name**          --- PMT name                 
-* **num_side_x**    ---                  
-* **num_side_y**    ---                  
-* **gap**           ---                  
+* **num_side_x**    --- number of PMTs (x-axis)
+* **num_side_y**    --- number of PMTs (y-axis)               
+* **gap**           --- size between PMTs, mm
 * **size**          --- board size, mm   
 * **chip_num_size** --- array size (num x num array) 
 * **chip_pitch**    --- distance between adjacent pixels 
@@ -25,9 +25,9 @@ _____
 * **chip_offset**   --- chip offset                
 * **focal_length**  --- distance between Cherenkov radiator and PD&Electrocics , mm
 * **trg_window**    --- trigger window, ns                
-* **origin_pos._0** --- x coordinate of board (center?)         
-* **origin_pos._1** --- y coordinate of board (center?)           
-* **origin_pos._2** --- z coordinate of board (center?)   
+* **origin_pos._0** --- x coordinate of board center, mm 
+* **origin_pos._1** --- y coordinate of board center, mm       
+* **origin_pos._2** --- z coordinate of board center, mm
 
 ***
 
