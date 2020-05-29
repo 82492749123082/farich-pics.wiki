@@ -70,7 +70,7 @@ Numbers of circles on each board is equal to `N_circles`.
 
 #### `DataPreprocessing.generate_boards_randnum(board_size, N_circles, N_boards)`
 Generate (`N_boards`) boards with data from parsed files with `size=(board_size, board_size)`.
-Numbers of circles on each board between `(0, N_circles)`.
+Numbers of circles on each board between `[1, N_circles]`.
 
 > **Parameters**:
 > * `board_size`: axis size or generated boards (px)
