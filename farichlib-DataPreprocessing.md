@@ -4,7 +4,7 @@
 
 This class translates raw data into prepared datasets
 
-#### `DataPreprocessing.__init__(ellipse_format=False)`
+#### `__init__(self, ellipse_format=False)`
 Init class DataPreprocessing
 > **Parameters**:
 > * `ellipse_format`: set output format (`True` — ellipses, `False` — circles)
@@ -22,7 +22,7 @@ Returns pixels of the detector
 
 > **Returns**: array from min to max coordinate of the detector with binning as pixels on one side
 
-#### `DataPreprocessing.parse_root(*rootFiles)`
+#### `parse_root(self, *rootFiles)`
 Parse root files
 
 > **Parameters**:
@@ -30,7 +30,7 @@ Parse root files
 
 > **Returns**: `None`
 
-#### `DataPreprocessing.parse_pickle(*pickleFiles)`
+#### `parse_pickle(self, *pickleFiles)`
 Parse pickle files
 
 > **Parameters**:
@@ -38,7 +38,7 @@ Parse pickle files
 
 > **Returns**: `None`
 
-#### `DataPreprocessing.get_images()`
+#### `get_images(self)`
 Returns prepared dataset from previously parsed files
 
 > **Parameters**: `None`
@@ -46,7 +46,7 @@ Returns prepared dataset from previously parsed files
 > **Returns**: `(X, y)` dataset. 
 > `X` is the pixel detector, `y` is a vector of coordinate the circle center and its radius (in pixels)
 
-#### `DataPreprocessing.save_data(filename="data/temp.pkl")`
+#### `save_data(self, filename="data/temp.pkl")`
 Save prepared dataset to pickle file
 
 > **Parameters**:
@@ -54,7 +54,7 @@ Save prepared dataset to pickle file
 
 > **Returns**: `None`
 
-#### `DataPreprocessing.generate_boards(board_size, N_circles, N_boards)`
+#### `generate_boards(self, board_size, N_circles, N_boards)`
 Generate (`N_boards`) boards with data from parsed files with `size=(board_size, board_size)`.
 Numbers of circles on each board is equal to `N_circles`.
 
@@ -68,7 +68,7 @@ Numbers of circles on each board is equal to `N_circles`.
 > * `h_all` : list of ellipses/circles parameters on a board
 > * `mask_all` : list of ellipses/circles masks on a board
 
-#### `DataPreprocessing.generate_boards_randnum(board_size, N_circles, N_boards)`
+#### `generate_boards_randnum(self, board_size, N_circles, N_boards)`
 Generate (`N_boards`) boards with data from parsed files with `size=(board_size, board_size)`.
 Numbers of circles on each board between `[1, N_circles]`.
 
