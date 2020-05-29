@@ -9,7 +9,7 @@ Init class DataPreprocessing
 > **Parameters**:
 > * `ellipse_format`: set output format (`True` — ellipses, `False` — circles)
 
-#### `DataPreprocessing.get_axis_size(x_center, x_size, pmt_size, gap, chip_size, chip_num_size)`
+#### `get_axis_size(self, x_center, x_size, pmt_size, gap, chip_size, chip_num_size)`
 Returns pixels of the detector
 
 > **Parameters**:
