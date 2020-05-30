@@ -5,12 +5,12 @@
 This class translates raw data into prepared datasets
 
 #### `__init__(self, ellipse_format=False)`
-Init class DataPreprocessing
+Initialize class DataPreprocessing
 > **Parameters**:
 > * `ellipse_format`: set output format (`True` — ellipses, `False` — circles)
 
 #### `get_axis_size(self, x_center, x_size, pmt_size, gap, chip_size, chip_num_size)`
-Returns pixels of the detector
+Return pixels of the detector
 
 > **Parameters**:
 > * `x_center`: center point of the detector on x side (mm)
@@ -39,7 +39,7 @@ Parse pickle files
 > **Returns**: `None`
 
 #### `get_images(self)`
-Returns prepared dataset from previously parsed files
+Return prepared dataset from previously parsed files
 
 > **Parameters**: `None`
 
