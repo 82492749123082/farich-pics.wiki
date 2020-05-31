@@ -4,7 +4,7 @@
 
 This class translates raw data into prepared datasets
 
-#### `__init__(self, ellipse_format=False)`
+#### `__init__(self, ellipse_format=True)`
 Initialize class DataPreprocessing
 > **Parameters**:
 > * `ellipse_format`: set output format (`True` — ellipses, `False` — circles)
@@ -37,6 +37,12 @@ Parse pickle files
 > * `pickleFiles`: paths to pickle files
 
 > **Returns**: `None`
+
+#### `process_root(self, *rootFiles)`
+equal `parse_root` for `ellipse_format==True`
+
+> **Parameters**:
+> * `rootFiles`: paths to pickle files
 
 #### `get_images(self)`
 Return prepared dataset from previously parsed files
