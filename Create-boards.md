@@ -7,7 +7,7 @@ After that, we can just train some models.
 ### How to process raw MC and save data
 
 ```python
-from farichlib.DataPreprocessing import DataPreprocessing
+from farichlib import DataPreprocessing
 import pickle
 
 dp = DataPreprocessing()
@@ -18,7 +18,7 @@ dp.save_data('data.pkl')
 ### How to get toy-boards with real rings from MC
 
 ```python
-from farichlib.DataPreprocessing import DataPreprocessing
+from farichlib import DataPreprocessing
 import pickle
 
 dp = DataPreprocessing()
