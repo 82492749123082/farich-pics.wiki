@@ -22,6 +22,14 @@ Return pixels of the detector
 
 > **Returns**: array from min to max coordinate of the detector with binning as pixels on one side
 
+#### `get_board_size(self, info_arrays)`
+Return pixels of the detector
+
+> **Parameters**:
+> * `info_arrays`: arrays from info_sim in ROOT-file
+
+> **Returns**: `(xedges, yedges)` - x, y arrays
+
 #### `parse_root(self, *rootFiles)`
 Parse root files
 
@@ -87,3 +95,25 @@ Numbers of circles on each board between `[1, N_circles]`.
 > * `H_all` : list of generated boards (as sparse arrays)
 > * `h_all` : list of ellipses/circles parameters on a board
 > * `mask_all` : list of ellipses/circles masks on a board
+
+#### `generate_3d_boards(self, board_size, N_circles, N_boards)`
+Generate 3D (`N_boards`) boards with data from parsed files with `size=(board_size, board_size)`.
+Numbers of circles on each board is equal to `N_circles`.
+
+> **Parameters**:
+> * `board_size`: axis size or generated boards (px)
+> * `N_circles` : maximum number of circles
+> * `N_boards` : number of generated boards
+
+> **Returns**: `H_all` - array of arrays with four columns `(x, y, time, ring_index)`
+
+#### `generate_3d_boards_randnum(self, board_size, N_circles, N_boards)`
+Generate (`N_boards`) boards with data from parsed files with `size=(board_size, board_size)`.
+Numbers of circles on each board between `[1, N_circles]`.
+
+> **Parameters**:
+> * `board_size`: axis size or generated boards (px)
+> * `N_circles` : maximum number of circles
+> * `N_boards` : number of generated boards
+
+> **Returns**: `H_all` - array of arrays with four columns `(x, y, time, ring_index)`
