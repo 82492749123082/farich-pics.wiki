@@ -9,7 +9,7 @@
 * Advantages
 * Disadvantages
     - multidimensional features space. Dimensional decreasing 
-    - **we cannot get the same results**
+    - **we cannot get good results** 👎   
 
 
 ### *ElasticNet* [2]
@@ -22,7 +22,7 @@ The authors thought out the energy function that we minimize and get rings param
     * extremely high speed 1 ms
 * Disadvantages
     * uses iterations
-    * **we cannot get the same results**
+    * **we cannot get the same results as in the article [2]**
 
 ### *Almagest* [4]
 
