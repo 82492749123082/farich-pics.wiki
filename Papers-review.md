@@ -34,7 +34,7 @@ The authors use Ptolemy geometry theorem related with circles to check points se
     * GPU support
 * Disadvantages
     * `O(N) ~ N!/( (N-4)! 4! )` for circles without tricks
-    * circles (i don't know about ellipses support)
+    * circles (i've used pascal theorem for ellipses)
 
 ### Articles
 1. [Ring recognition and electron identification in the RICH](https://doi.org/10.1088/1742-6596/219/3/032015) (Lebedev, Höhne, Ososkov)
