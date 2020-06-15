@@ -33,6 +33,7 @@ The authors use Ptolemy geometry theorem related with circles to check points se
     * fast multiple ring searching and can be used in trigger
     * GPU support
 * Disadvantages
+    * `O(N) ~ N!/( (N-4)! 4! )` for circles without tricks
     * circles (i don't know about ellipses support)
 
 ### Articles
