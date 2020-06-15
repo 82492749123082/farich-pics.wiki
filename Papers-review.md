@@ -30,7 +30,7 @@ The authors thought out the energy function that we minimize and get rings param
 The authors use Ptolemy geometry theorem related with circles to check points sets
 
 * Advantages
-    * fast multiple ring searching and can be used in trigger
+    * fast? multiple ring searching and can be used in trigger
     * GPU support
 * Disadvantages
     * `O(N) ~ N!/( (N-4)! 4! )` for circles without tricks
