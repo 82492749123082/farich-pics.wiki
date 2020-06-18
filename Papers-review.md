@@ -7,9 +7,11 @@
 #### Description
 
 * Advantages
+    - has implementation in Python
 * Disadvantages
     - multidimensional features space. Dimensional decreasing 
-    - **we cannot get good results** 👎   
+    - slow
+    - performs well only on noiseless data   
 
 
 ### *ElasticNet* [2]
@@ -18,10 +20,10 @@
 The authors thought out the energy function that we minimize and get rings parameters
 
 * Advantages
-    * very good efficiency
-    * extremely high speed 1 ms
+    - very good efficiency
+    - extremely high speed 1 ms
 * Disadvantages
-    * uses iterations
+    - uses iterations
     * **we cannot get the same results as in the article [2]**
 
 ### *Almagest* [4]
